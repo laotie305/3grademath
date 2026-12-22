@@ -1,0 +1,6 @@
+{
+  "name": "植物防线数学图鉴",
+  "description": "融合植物大战僵尸主题与现代图鉴风的小学三年级下册（人教版）数学科普海报、交互实验工具与四级防线答题挑战应用。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

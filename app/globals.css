@@ -1,0 +1,111 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-paper: #FAF7F0;
+  --color-paper-deep: #F2ECE0;
+  --color-paper-card: #FFFDF8;
+  --color-rule: #DDD5C5;
+  --color-rule-strong: #C9BFA9;
+  --color-forest: #1E3324;
+  --color-forest-soft: #4F6354;
+  --color-forest-muted: #708274;
+  --color-lawn-light: #79B851;
+  --color-lawn-dark: #6AA645;
+  --color-lawn-deep: #4A7D2E;
+  --color-sun: #F2B705;
+  --color-sun-deep: #B57C00;
+  --color-sun-soft: #FEF6D8;
+  --color-pea: #3E8E41;
+  --color-pea-deep: #29632C;
+  --color-pea-soft: #E8F4E6;
+  --color-ice: #2A85B5;
+  --color-ice-deep: #1D6185;
+  --color-ice-soft: #E6F3F9;
+  --color-ember: #D94F30;
+  --color-ember-deep: #A8371E;
+  --color-ember-soft: #FCECE8;
+  --color-nut: #8C5E3C;
+  --font-serif: var(--font-serif-sc), "Songti SC", "STSong", serif;
+  --font-sans: var(--font-sans-sc), "PingFang SC", "Microsoft YaHei", sans-serif;
+  --font-mono: var(--font-mono-num), ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  body {
+    background-color: #FAF7F0;
+    color: #1E3324;
+    background-image:
+      radial-gradient(rgba(30, 51, 36, 0.03) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(242, 236, 224, 0.35), rgba(250, 247, 240, 0));
+    background-size: 24px 24px, 100% 420px;
+  }
+
+  button,
+  [role="button"] {
+    cursor: pointer;
+  }
+}
+
+.font-atlas {
+  font-family: var(--font-serif-sc), "Songti SC", "STSong", serif;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.lawn-checker {
+  background-color: #79B851;
+  background-image:
+    linear-gradient(45deg, #6AA645 25%, transparent 25%),
+    linear-gradient(-45deg, #6AA645 25%, transparent 25%),
+    linear-gradient(45deg, transparent 75%, #6AA645 75%),
+    linear-gradient(-45deg, transparent 75%, #6AA645 75%);
+  background-size: 64px 64px;
+  background-position: 0 0, 0 32px, 32px -32px, -32px 0;
+}
+
+.atlas-grid-paper {
+  background-color: #FFFDF8;
+  background-image:
+    linear-gradient(to right, rgba(62, 142, 65, 0.07) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(62, 142, 65, 0.07) 1px, transparent 1px);
+  background-size: 20px 20px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+@keyframes gentle-sway {
+  0%, 100% {
+    transform: rotate(-2deg) translateY(0);
+  }
+  50% {
+    transform: rotate(2deg) translateY(-3px);
+  }
+}
+
+@keyframes sun-drift {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-8px) rotate(12deg);
+  }
+}
+
+.animate-gentle-sway {
+  animation: gentle-sway 3.2s ease-in-out infinite;
+}
+
+.animate-sun-drift {
+  animation: sun-drift 4.8s ease-in-out infinite;
+}
